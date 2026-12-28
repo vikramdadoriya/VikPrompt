@@ -218,3 +218,80 @@ footer p { color: var(--muted); font-size: 12px; }
   .prompt-grid { grid-template-columns: 1fr; }
   footer { flex-direction: column; gap: 15px; text-align: center; }
 }
+
+/* ===== VIKPROMPT 2.0 IMAGE CARDS ===== */
+
+.prompt-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.prompt-image {
+  height: 190px;
+  position: relative;
+  overflow: hidden;
+  background: #252038;
+}
+
+.prompt-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.prompt-card:hover .prompt-image img {
+  transform: scale(1.06);
+}
+
+.image-category {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: #100d1ddd;
+  color: #c4b5fd;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.prompt-content {
+  padding: 20px;
+}
+
+.prompt-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.prompt-title-row h3 {
+  margin: 0;
+}
+
+.heart-btn {
+  background: #29213e;
+  color: white;
+  border: 1px solid #59447f;
+  border-radius: 8px;
+  width: 37px;
+  height: 37px;
+  font-size: 20px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.heart-btn.saved {
+  color: #ff5d9e;
+  border-color: #ff5d9e;
+}
+
+.prompt-content p {
+  margin-top: 13px;
+  min-height: 105px;
+}
+
+.prompt-content .copy-btn {
+  margin-top: 15px;
+}
