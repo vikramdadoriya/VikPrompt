@@ -4,72 +4,145 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="VikPrompt - Discover creative AI image generation prompts.">
-  <title>VikPrompt | AI Image Prompts</title>
+  <meta name="theme-color" content="#090810">
+  <meta name="description" content="Discover premium AI image generation prompts at VikPrompt. Explore portrait, cinematic, anime, fashion, 3D art and nature prompts.">
+  <title>VikPrompt | Premium AI Image Prompts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="navbar">
-  <a href="#" class="logo">Vik<span>Prompt.</span></a>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#categories">Categories</a>
-    <a href="#prompts">Explore</a>
-  </nav>
-  <a href="#prompts" class="nav-btn">Explore Prompts ↗</a>
-</header>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-<main>
-<section class="hero" id="home">
-  <div class="tag">✦ YOUR CREATIVE PROMPT LIBRARY</div>
-  <h1>Imagine It.<br><span>Create It.</span></h1>
-  <p>Discover powerful AI image prompts and turn your imagination into stunning visuals.</p>
-  <a href="#prompts" class="primary-btn">Explore Prompts →</a>
-  <div class="hero-note">✦ Creative inspiration starts here</div>
-</section>
+  <header class="navbar">
+    <a href="#home" class="logo">Vik<span>Prompt</span><b>.</b></a>
 
-<section class="section" id="categories">
-  <div class="section-heading">
-    <div>
-      <span class="eyebrow">EXPLORE COLLECTIONS</span>
-      <h2>Browse Categories</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#explore">Explore</a>
+      <a href="#favorites">Favourites</a>
+    </nav>
+
+    <a href="#explore" class="nav-cta">Explore Prompts ↗</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-badge">
+        <span class="live-dot"></span>
+        YOUR CREATIVE PROMPT UNIVERSE
+      </div>
+
+      <h1>Imagine it.<br>Prompt it. <span>Create.</span></h1>
+
+      <p class="hero-description">
+        Discover powerful AI image prompts and turn your imagination
+        into extraordinary visuals.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#explore" class="primary-btn">Explore Prompts ↗</a>
+        <a href="#categories" class="secondary-btn">Browse Categories</a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong id="heroCount">108+</strong><span>Creative prompts</span></div>
+        <div><strong>06</strong><span>Categories</span></div>
+        <div><strong>FREE</strong><span>Always accessible</span></div>
+      </div>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">FIND YOUR STYLE</span>
+          <h2>Explore Categories</h2>
+        </div>
+        <p>One universe. Endless creativity.</p>
+      </div>
+
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="explore-section" id="explore">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">YOUR NEXT MASTERPIECE</span>
+          <h2>Explore Prompts<span class="purple-dot">.</span></h2>
+          <p class="section-subtitle">Find the perfect prompt for your next creation.</p>
+        </div>
+        <span class="result-count" id="count">108 Prompts</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span>⌕</span>
+          <input id="search" type="search" placeholder="Search prompts, styles or categories...">
+          <kbd>SEARCH</kbd>
+        </div>
+        <button id="favoriteFilter" class="filter-fav">♡ Favourites</button>
+      </div>
+
+      <div class="filter-list" id="filterList">
+        <button class="filter-chip active" data-category="All">All prompts</button>
+        <button class="filter-chip" data-category="Portrait">Portrait</button>
+        <button class="filter-chip" data-category="Cinematic">Cinematic</button>
+        <button class="filter-chip" data-category="Anime">Anime</button>
+        <button class="filter-chip" data-category="Fashion">Fashion</button>
+        <button class="filter-chip" data-category="3D Art">3D Art</button>
+        <button class="filter-chip" data-category="Nature">Nature</button>
+      </div>
+
+      <div class="prompt-grid" id="promptGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div>✦</div>
+        <h3>No prompts found</h3>
+        <p>Try another search or category.</p>
+        <button id="resetBtn" class="secondary-btn">Reset filters</button>
+      </div>
+    </section>
+
+    <section class="creator-section">
+      <span class="eyebrow">THE CREATIVE VISION</span>
+      <h2>Created for <span>Creators.</span></h2>
+      <p>A growing library of creative ideas, designed to make AI image creation easier and more inspiring.</p>
+      <a href="#explore" class="primary-btn">Start Exploring ↗</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">Vik<span>Prompt</span><b>.</b></a>
+    <p>Made for imagination. Built for creators.</p>
+    <span>© 2026 VikPrompt. All rights reserved.</span>
+  </footer>
+
+  <div class="creator-credit">
+    <span class="credit-dot"></span>
+    MADE BY <strong>VIKRAM DADORIYA</strong>
+  </div>
+
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="prompt-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <img id="modalImage" class="modal-image" src="" alt="">
+      <div class="modal-body">
+        <span class="eyebrow" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="prompt-text-box" id="modalPrompt"></div>
+        <button id="modalCopy" class="primary-btn full-btn">Copy Full Prompt ↗</button>
+      </div>
     </div>
   </div>
-  <div class="categories">
-    <button class="category active" data-category="All">All</button>
-    <button class="category" data-category="Portrait">Portrait</button>
-    <button class="category" data-category="Cinematic">Cinematic</button>
-    <button class="category" data-category="Anime">Anime</button>
-    <button class="category" data-category="Fashion">Fashion</button>
-    <button class="category" data-category="3D Art">3D Art</button>
-    <button class="category" data-category="Nature">Nature</button>
-  </div>
-</section>
 
-<section class="section" id="prompts">
-  <div class="section-heading">
-    <div>
-      <span class="eyebrow">HANDPICKED INSPIRATION</span>
-      <h2>Explore Prompts</h2>
-    </div>
-    <span class="count" id="count">0 Prompts</span>
-  </div>
+  <div class="toast" id="toast">✓ Prompt copied!</div>
 
-  <div class="search-box">
-    <span>⌕</span>
-    <input id="search" type="search" placeholder="Search your next creation...">
-  </div>
-
-  <div class="prompt-grid" id="promptGrid"></div>
-</section>
-</main>
-
-<footer>
-  <a href="#" class="logo">Vik<span>Prompt.</span></a>
-  <p>Made for creative minds. © 2026 VikPrompt.</p>
-</footer>
-
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
